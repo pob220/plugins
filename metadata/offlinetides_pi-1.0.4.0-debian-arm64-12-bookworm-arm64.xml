@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin version="1">
+  <name>OfflineTides</name>
+  <version>1.0.4.0</version>
+  <release>0</release>
+  <summary>Offline tidal-height forecasts from authenticated .xtdt packages.</summary>
+  <api-version>1.21</api-version>
+  <open-source>yes</open-source>
+  <author>Paul (pob220)</author>
+  <source>https://github.com/pob220/offlinetides_pi</source>
+  <description>Predict tidal heights at a chart position, waypoint or coordinates. Download the separate global data archive from the release page, extract it and open the .xtdt file in OfflineTides. Check the displayed vertical datum. Use official tide tables for navigation.</description>
+  <target>debian-arm64</target>
+  <build-target>debian</build-target>
+  <build-gtk>gtk3</build-gtk>
+  <target-version>12</target-version>
+  <target-arch>arm64</target-arch>
+  <tarball-url>https://github.com/pob220/offlinetides_pi/releases/download/v1.0.4.0/offlinetides_pi-1.0.4.0-debian-arm64-12-bookworm-arm64.tar.gz</tarball-url>
+  <tarball-checksum>670ef012f4beb69c4bc6c4af43125796471f84fcdb647362840d717d85efcdb7</tarball-checksum>
+  <info-url>https://github.com/pob220/offlinetides_pi/releases/tag/v1.0.4.0</info-url>
+</plugin>
